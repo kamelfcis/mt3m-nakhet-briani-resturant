@@ -17,7 +17,11 @@ import { useExport } from '@/hooks/useExport';
 import { useOrders } from '@/hooks/useOrders';
 import { getDateRange } from '@/hooks/useAnalytics';
 import { dateOnlyFromDate } from '@/lib/order/sales-range';
-import { formatCurrencyAmount, toCurrencyLocale } from '@/lib/order/format-currency';
+import {
+  DEFAULT_CURRENCY,
+  formatCurrencyAmount,
+  toCurrencyLocale,
+} from '@/lib/order/format-currency';
 import { formatLocaleDate } from '@/lib/dateLocale';
 import { pctChange } from '@/lib/analytics/compare-period';
 import { CompareBadge } from '@/components/dashboard/reports/CompareBadge';
@@ -82,7 +86,7 @@ export default function ShiftPage() {
   });
 
   const currencyLocale = toCurrencyLocale(locale);
-  const currency = settings?.currency ?? todayData?.orders[0]?.currency ?? 'EGP';
+  const currency = settings?.currency ?? todayData?.orders[0]?.currency ?? DEFAULT_CURRENCY;
   const kpis = todayData?.kpis;
   const yesterdayKpis = yesterdayData?.kpis;
 

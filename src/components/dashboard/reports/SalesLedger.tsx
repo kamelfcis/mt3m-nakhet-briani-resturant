@@ -26,7 +26,11 @@ import { fetchStaffOrderForReceipt } from '@/hooks/useStaffOrder';
 import { useDeleteOrder } from '@/hooks/useOrders';
 import { salesReportKeys } from '@/hooks/useSalesReport';
 import { formatLocaleDate } from '@/lib/dateLocale';
-import { formatCurrencyAmount, type CurrencyLocale } from '@/lib/order/format-currency';
+import {
+  DEFAULT_CURRENCY,
+  formatCurrencyAmount,
+  type CurrencyLocale,
+} from '@/lib/order/format-currency';
 import { printReceiptElement, receiptDomId } from '@/lib/order/print-receipt';
 import { formatDisplayPhone } from '@/lib/phone/normalize';
 import { cn, getLocalizedText } from '@/lib/utils';
@@ -236,7 +240,7 @@ function SalesOrderDetail({
     );
   }
 
-  const currency = data.currency || 'EGP';
+  const currency = data.currency || DEFAULT_CURRENCY;
   const phone = data.customer_phone ? formatDisplayPhone(data.customer_phone) : '';
   const when = formatLocaleDate(data.created_at, 'dd/MM/yyyy HH:mm', locale);
   const diningLabel = data.dining_mode === 'dining' ? tOrders('dining') : tOrders('takeaway');
@@ -644,7 +648,7 @@ function SalesOrderCard({
   tCommon: CopyFn;
 }) {
   const cancelled = order.status === 'cancelled';
-  const total = money(Number(order.total), order.currency || 'EGP', currencyLocale);
+  const total = money(Number(order.total), order.currency || DEFAULT_CURRENCY, currencyLocale);
   const when = formatLocaleDate(order.created_at, 'dd/MM/yyyy HH:mm', locale);
 
   return (
@@ -757,7 +761,7 @@ function SalesOrderRows({
   tCommon: CopyFn;
 }) {
   const cancelled = order.status === 'cancelled';
-  const total = money(Number(order.total), order.currency || 'EGP', currencyLocale);
+  const total = money(Number(order.total), order.currency || DEFAULT_CURRENCY, currencyLocale);
   const when = formatLocaleDate(order.created_at, 'dd/MM/yyyy HH:mm', locale);
 
   return (

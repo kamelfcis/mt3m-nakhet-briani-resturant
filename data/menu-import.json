@@ -1,0 +1,509 @@
+{
+  "$comment": "Nakhat Al Biryani menu. Source: customer WhatsApp chat (06/12/2026) + menu posters. Prices in SAR. Products with price null are imported hidden (is_available=false) until the restaurant supplies a price. 'image' is the WhatsApp poster id (IMG-20261206-<image>-*.jpg).",
+  "currency": "SAR",
+  "restaurant": {
+    "name_ar": "مطعم نكهة البرياني",
+    "name_en": "Nakhat Al Biryani Restaurant",
+    "currency": "SAR",
+    "phone": "+966 55 895 1057",
+    "whatsapp": "+966558951057",
+    "instagram": "biryaniflavor.ksa",
+    "facebook": "biryaniflavor.ksa",
+    "tiktok": "biryaniflavor.ksa",
+    "address_ar": "الخرج - طريق الملك فيصل - حديقة الملك عبدالعزيز",
+    "address_en": "King Faisal Road, King Abdulaziz Park, Al-Kharj, Saudi Arabia"
+  },
+  "categories": [
+    {
+      "key": "biryani",
+      "name_ar": "البرياني",
+      "name_en": "Biryani",
+      "products": [
+        {
+          "key": "chicken-biryani",
+          "name_ar": "برياني دجاج",
+          "name_en": "Chicken Biryani",
+          "image": "WA0043",
+          "sizes": [
+            { "code": "s", "label_ar": "صغير", "label_en": "Small", "price": 19 },
+            { "code": "m", "label_ar": "وسط", "label_en": "Medium", "price": 37 },
+            { "code": "l", "label_ar": "عائلي", "label_en": "Family", "price": 69 }
+          ]
+        },
+        {
+          "key": "hashi-biryani",
+          "name_ar": "برياني لحم حاشي",
+          "name_en": "Hashi (Camel) Biryani",
+          "price": 36,
+          "image": "WA0057"
+        },
+        {
+          "key": "shrimp-biryani",
+          "name_ar": "برياني روبيان",
+          "name_en": "Shrimp Biryani",
+          "price": 26,
+          "image": "WA0040"
+        }
+      ]
+    },
+    {
+      "key": "rice",
+      "name_ar": "أطباق الرز",
+      "name_en": "Rice Dishes",
+      "products": [
+        {
+          "key": "plain-biryani-rice",
+          "name_ar": "رز برياني سادة",
+          "name_en": "Plain Biryani Rice",
+          "price": 14,
+          "image": "WA0068"
+        },
+        {
+          "key": "plain-white-rice",
+          "name_ar": "أرز أبيض سادة",
+          "name_en": "Plain White Rice",
+          "price": 7,
+          "image": "WA0065"
+        },
+        {
+          "key": "fried-rice",
+          "name_ar": "أرز فرايد رايس",
+          "name_en": "Fried Rice",
+          "price": 15,
+          "image": "WA0032"
+        },
+        {
+          "key": "egg-fried-rice",
+          "name_ar": "أرز فرايد رايس بالبيض",
+          "name_en": "Egg Fried Rice",
+          "price": 16
+        },
+        {
+          "key": "shrimp-fried-rice",
+          "name_ar": "أرز فرايد رايس بالروبيان",
+          "name_en": "Shrimp Fried Rice",
+          "price": 20
+        },
+        {
+          "key": "chicken-fried-rice",
+          "name_ar": "أرز فرايد رايس بالدجاج",
+          "name_en": "Chicken Fried Rice",
+          "price": 18
+        }
+      ]
+    },
+    {
+      "key": "curry",
+      "name_ar": "أطباق الكاري",
+      "name_en": "Curry Dishes",
+      "products": [
+        {
+          "key": "tikka-masala",
+          "name_ar": "تكا مسالا",
+          "name_en": "Tikka Masala",
+          "price": 35,
+          "image": "WA0033"
+        },
+        {
+          "key": "butter-chicken-masala",
+          "name_ar": "دجاج مسالا بالزبدة",
+          "name_en": "Butter Chicken Masala",
+          "price": 28,
+          "image": "WA0029"
+        },
+        {
+          "key": "chicken-masala",
+          "name_ar": "دجاج مسالا",
+          "name_en": "Chicken Masala",
+          "price": 27,
+          "image": "WA0048"
+        },
+        {
+          "key": "harri-mutton-masala",
+          "name_ar": "لحم حري مسالا",
+          "name_en": "Mutton Masala",
+          "price": 42,
+          "image": "WA0055"
+        },
+        {
+          "key": "harri-mutton-achar",
+          "name_ar": "لحم حري أشار",
+          "name_en": "Mutton Achar",
+          "price": 42,
+          "image": "WA0034"
+        },
+        {
+          "key": "harri-mutton-fry",
+          "name_ar": "لحم حري مقلي",
+          "name_en": "Mutton Fry",
+          "price": 44,
+          "image": "WA0083"
+        },
+        {
+          "key": "beef-masala",
+          "name_ar": "لحم عجل مسالا",
+          "name_en": "Beef Masala",
+          "price": 30,
+          "image": "WA0084"
+        },
+        { "key": "beef-achar", "name_ar": "لحم عجل أشار", "name_en": "Beef Achar", "price": 30 },
+        {
+          "key": "beef-fry-special",
+          "name_ar": "لحم عجل مقلي خاص",
+          "name_en": "Special Beef Fry",
+          "price": 32
+        }
+      ]
+    },
+    {
+      "key": "tandoori",
+      "name_ar": "أطباق التندوري",
+      "name_en": "Tandoori Dishes",
+      "products": [
+        {
+          "key": "tandoori-drumsticks-mozzarella",
+          "name_ar": "أفخاذ دجاج تندوري مع موزريلا والماش",
+          "name_en": "Tandoori Chicken Drumsticks with Mozzarella & Mash",
+          "price": 20,
+          "image": "WA0051"
+        },
+        {
+          "key": "chicken-kebab",
+          "name_ar": "كباب دجاج",
+          "name_en": "Chicken Kebab",
+          "price": 28,
+          "image": "WA0064"
+        },
+        {
+          "key": "meat-kebab",
+          "name_ar": "كباب لحم",
+          "name_en": "Meat Kebab",
+          "price": 35,
+          "image": "WA0049"
+        },
+        {
+          "key": "tandoori-tikka",
+          "name_ar": "تندوري تكا",
+          "name_en": "Tandoori Tikka",
+          "price": 38,
+          "image": "WA0090"
+        },
+        {
+          "key": "tandoori-reshmi",
+          "name_ar": "تندوري رشمي",
+          "name_en": "Tandoori Reshmi",
+          "price": 38,
+          "image": "WA0027"
+        },
+        {
+          "key": "classic-chicken-kebab",
+          "name_ar": "كلاسيك كباب دجاج",
+          "name_en": "Classic Chicken Kebab",
+          "price": 35,
+          "image": "WA0061"
+        },
+        {
+          "key": "mix-kebab",
+          "name_ar": "مشكل كباب",
+          "name_en": "Mix Kebab",
+          "price": 35,
+          "image": "WA0071"
+        },
+        {
+          "key": "mix-tikka-reshmi",
+          "name_ar": "مشكل تكا ورشمي",
+          "name_en": "Mix Tikka & Reshmi",
+          "price": 46,
+          "image": "WA0067"
+        },
+        {
+          "key": "tandoori-chicken-half",
+          "name_ar": "تندوري دجاج نص حبة",
+          "name_en": "Tandoori Chicken (Half)",
+          "price": 29
+        },
+        {
+          "key": "mix-tandoori",
+          "name_ar": "مشكل تندوري",
+          "name_en": "Mix Tandoori Platter",
+          "price": 110,
+          "image": "WA0093"
+        },
+        {
+          "key": "tandoori-chicken-pieces",
+          "name_ar": "قطع دجاج تندوري",
+          "name_en": "Tandoori Chicken Pieces",
+          "price": null,
+          "image": "WA0060"
+        }
+      ]
+    },
+    {
+      "key": "fish",
+      "name_ar": "الأسماك",
+      "name_en": "Fish",
+      "products": [
+        {
+          "key": "kingfish-plain-half-kg",
+          "name_ar": "سمك كنعد سادة (نص كيلو)",
+          "name_en": "Plain Kingfish (Half Kilo)",
+          "price": 40
+        },
+        {
+          "key": "zubaidi-plain-half-kg",
+          "name_ar": "سمك زبيدي سادة (نص كيلو)",
+          "name_en": "Plain Zubaidi Fish (Half Kilo)",
+          "price": 36
+        },
+        {
+          "key": "fillet-plain-half-kg",
+          "name_ar": "سمك فيليه سادة (نص كيلو)",
+          "name_en": "Plain Fish Fillet (Half Kilo)",
+          "price": 23
+        },
+        {
+          "key": "ankara-fish",
+          "name_ar": "سمك أنقارا",
+          "name_en": "Ankara Fish",
+          "price": 25,
+          "image": "WA0031"
+        },
+        {
+          "key": "ankara-fish-fried-rice",
+          "name_ar": "سمك أنقارا مع فرايد رايس",
+          "name_en": "Ankara Fish with Fried Rice",
+          "price": 25,
+          "image": "WA0052"
+        },
+        {
+          "key": "kingfish-meal",
+          "name_ar": "سمك كنعد",
+          "name_en": "Kingfish",
+          "description_ar": "يقدم مع الأرز والسلطة",
+          "description_en": "Served with rice and salad",
+          "price": 35,
+          "image": "WA0035"
+        },
+        {
+          "key": "zubaidi-meal",
+          "name_ar": "سمك زبيدي",
+          "name_en": "Zubaidi Fish",
+          "description_ar": "يقدم مع الأرز والسلطة",
+          "description_en": "Served with rice and salad",
+          "price": 31,
+          "image": "WA0054"
+        },
+        {
+          "key": "fish-fillet-meal",
+          "name_ar": "سمك فيليه",
+          "name_en": "Fish Fillet",
+          "description_ar": "يقدم مع الأرز والسلطة",
+          "description_en": "Served with rice and salad",
+          "price": 23,
+          "image": "WA0044"
+        }
+      ]
+    },
+    {
+      "key": "chinese",
+      "name_ar": "الأطباق الصينية",
+      "name_en": "Chinese Dishes",
+      "products": [
+        {
+          "key": "chicken-manchurian",
+          "name_ar": "مانجوري دجاج",
+          "name_en": "Chicken Manchurian",
+          "price": 23,
+          "image": "WA0046"
+        },
+        {
+          "key": "fish-manchurian",
+          "name_ar": "مانجوري سمك",
+          "name_en": "Fish Manchurian",
+          "price": 28,
+          "image": "WA0036"
+        },
+        {
+          "key": "veg-manchurian",
+          "name_ar": "مانجوري خضار",
+          "name_en": "Vegetable Manchurian",
+          "price": 15,
+          "image": "WA0042"
+        },
+        {
+          "key": "alistro-chicken",
+          "name_ar": "اليسترو دجاج",
+          "name_en": "Alistro Chicken",
+          "price": 30,
+          "image": "WA0030"
+        },
+        {
+          "key": "pepper-chicken",
+          "name_ar": "دجاج بالفلفل",
+          "name_en": "Pepper Chicken",
+          "price": 28,
+          "image": "WA0028"
+        },
+        {
+          "key": "signature",
+          "name_ar": "شقنتشر",
+          "name_en": "Signature",
+          "price": 27,
+          "image": "WA0053"
+        }
+      ]
+    },
+    {
+      "key": "vegetables",
+      "name_ar": "أطباق الخضار",
+      "name_en": "Vegetable Dishes",
+      "products": [
+        {
+          "key": "mixed-vegetables",
+          "name_ar": "مشكل خضار",
+          "name_en": "Mixed Vegetables",
+          "price": 15,
+          "image": "WA0069"
+        },
+        {
+          "key": "dal-tadka",
+          "name_ar": "عدس تدكا",
+          "name_en": "Dal Tadka",
+          "price": 7,
+          "image": "WA0070"
+        },
+        {
+          "key": "dal-rice-meal",
+          "name_ar": "وجبة دال مع الرز",
+          "name_en": "Dal with Rice Meal",
+          "price": 12,
+          "image": "WA0045"
+        },
+        {
+          "key": "paneer-masala",
+          "name_ar": "بانير مسالا",
+          "name_en": "Paneer Masala",
+          "price": 25,
+          "image": "WA0096"
+        },
+        {
+          "key": "paneer-butter-masala",
+          "name_ar": "بانير مسالا بالزبدة",
+          "name_en": "Paneer Butter Masala",
+          "price": 25,
+          "image": "WA0097"
+        }
+      ]
+    },
+    {
+      "key": "soups",
+      "name_ar": "الشوربة",
+      "name_en": "Soups",
+      "products": [
+        {
+          "key": "seafood-soup",
+          "name_ar": "شوربة سي فود",
+          "name_en": "Seafood Soup",
+          "price": 15,
+          "image": "WA0098"
+        },
+        {
+          "key": "cream-seafood-soup",
+          "name_ar": "شوربة سي فود بالكريمة",
+          "name_en": "Creamy Seafood Soup",
+          "price": 16
+        }
+      ]
+    },
+    {
+      "key": "appetizers",
+      "name_ar": "المقبلات",
+      "name_en": "Appetizers",
+      "products": [
+        {
+          "key": "dragon-roll",
+          "name_ar": "دراقن رول",
+          "name_en": "Dragon Roll",
+          "price": 16,
+          "image": "WA0072"
+        },
+        { "key": "hummus", "name_ar": "حمص", "name_en": "Hummus", "price": 7, "image": "WA0038" },
+        { "key": "salad", "name_ar": "سلطة", "name_en": "Salad", "price": 6, "image": "WA0047" },
+        {
+          "key": "potato-samosa",
+          "name_ar": "سمبوسة بطاطس",
+          "name_en": "Potato Samosa",
+          "price": 10,
+          "image": "WA0056"
+        },
+        {
+          "key": "cheese-samosa",
+          "name_ar": "سمبوسة جبن",
+          "name_en": "Cheese Samosa",
+          "price": 12,
+          "image": "WA0066"
+        },
+        {
+          "key": "mixed-samosa",
+          "name_ar": "سمبوسة مكس",
+          "name_en": "Mixed Samosa",
+          "price": 11,
+          "image": "WA0063"
+        },
+        {
+          "key": "french-fries",
+          "name_ar": "بطاطس",
+          "name_en": "French Fries",
+          "price": 9,
+          "image": "WA0058"
+        },
+        {
+          "key": "classic-chicken",
+          "name_ar": "كلاسيك دجاج",
+          "name_en": "Classic Chicken Wrap",
+          "price": null,
+          "image": "WA0039"
+        }
+      ]
+    },
+    {
+      "key": "bread",
+      "name_ar": "الخبز",
+      "name_en": "Bread",
+      "products": [
+        { "key": "plain-naan", "name_ar": "نان سادة", "name_en": "Plain Naan", "price": 1 },
+        { "key": "butter-naan", "name_ar": "نان بالزبدة", "name_en": "Butter Naan", "price": 2 },
+        { "key": "garlic-naan", "name_ar": "نان بالثوم", "name_en": "Garlic Naan", "price": 2 },
+        { "key": "cheese-naan", "name_ar": "نان بالجبنة", "name_en": "Cheese Naan", "price": 4 },
+        {
+          "key": "chapati",
+          "name_ar": "خبز شباتي",
+          "name_en": "Chapati Bread",
+          "price": 1,
+          "image": "WA0073"
+        },
+        {
+          "key": "kulcha",
+          "name_ar": "خبز كولشا",
+          "name_en": "Kulcha Bread",
+          "price": 1.5,
+          "image": "WA0059"
+        }
+      ]
+    },
+    {
+      "key": "desserts",
+      "name_ar": "الحلا",
+      "name_en": "Desserts",
+      "products": [
+        {
+          "key": "gajar-ka-halwa",
+          "name_ar": "خاجركا حلوا",
+          "name_en": "Gajar Ka Halwa (Carrot Halwa)",
+          "price": 8,
+          "image": "WA0099"
+        }
+      ]
+    }
+  ]
+}

@@ -33,7 +33,11 @@ import {
   type Expense,
 } from '@/hooks/useExpenses';
 import { useRestaurantSettings } from '@/hooks/useSettings';
-import { formatCurrencyAmount, toCurrencyLocale } from '@/lib/order/format-currency';
+import {
+  DEFAULT_CURRENCY,
+  formatCurrencyAmount,
+  toCurrencyLocale,
+} from '@/lib/order/format-currency';
 
 const emptyForm = {
   amount: '',
@@ -63,7 +67,7 @@ export default function ExpensesPage() {
   const [form, setForm] = useState(emptyForm);
   const [deleteTarget, setDeleteTarget] = useState<Expense | null>(null);
 
-  const currency = settings?.currency ?? 'EGP';
+  const currency = settings?.currency ?? DEFAULT_CURRENCY;
   const currencyLocale = toCurrencyLocale(locale);
   const monthTotal = useMemo(() => sumExpenses(expenses), [expenses]);
   const monthLabel = format(new Date(year, month - 1, 1), 'MMMM yyyy');
