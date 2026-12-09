@@ -242,6 +242,7 @@ export default function CheckoutPage() {
               product_id: item.productId,
               quantity: item.quantity,
               size_option: item.has_size_options ? (item.sizeOption ?? null) : null,
+              size_code: item.sizeCode ?? null,
               weight_grams: item.weightGrams ?? null,
               notes: item.notes || null,
             })),

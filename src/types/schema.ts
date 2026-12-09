@@ -226,6 +226,7 @@ export const placeOrderItemSchema = z.object({
   product_id: z.string().uuid(),
   quantity: z.number().int().min(1).max(99),
   size_option: orderSizeOptionSchema.nullable().optional(),
+  size_code: z.string().trim().min(1).max(50).nullable().optional(),
   weight_grams: z.number().int().min(1).max(10000).nullable().optional(),
   notes: z.string().max(200).nullable().optional(),
 });
