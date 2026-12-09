@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { ThemeProvider as NextThemesProvider, useTheme as useNextTheme } from 'next-themes';
+import { useClientMounted } from '@/hooks/useClientMounted';
 
 type Theme = 'light' | 'dark' | 'system';
 
@@ -47,9 +48,11 @@ function ThemeProviderInner({ children }: { children: React.ReactNode }) {
 
 export function useTheme() {
   const { theme, setTheme, resolvedTheme } = useNextTheme();
+  // The server cannot know the stored theme; report the SSR default until hydrated.
+  const mounted = useClientMounted();
   return {
-    theme: (theme ?? 'light') as Theme,
+    theme: ((mounted && theme) || 'light') as Theme,
     setTheme: setTheme as (theme: Theme) => void,
-    resolvedTheme: (resolvedTheme ?? 'light') as 'light' | 'dark',
+    resolvedTheme: ((mounted && resolvedTheme) || 'light') as 'light' | 'dark',
   };
 }
